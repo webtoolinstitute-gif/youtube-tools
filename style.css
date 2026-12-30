@@ -1,0 +1,24 @@
+*{box-sizing:border-box}
+body{margin:0;color:#222;background:#fff;font:16px/1.8 "Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;overflow-wrap:anywhere}
+header,main,footer{max-width:760px;margin:0 auto;padding:16px 20px}
+header{border-bottom:1px solid #ddd}
+.brand{margin:0 0 6px;font-weight:700}
+nav a{display:inline-block;margin-right:20px;padding:6px 0}
+a{color:#0b57a4}
+h1{font-size:1.6rem;line-height:1.4;margin:20px 0 12px}
+h2{font-size:1.15rem;line-height:1.5;margin:32px 0 8px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{border:1px solid #ccc;padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#f3f5f7}
+.cards{list-style:none;padding:0}
+.cards li{border:1px solid #ccc;border-radius:6px;padding:14px 16px;margin:12px 0}
+.cards a{display:block;font-weight:700}
+.date{margin-top:32px;color:#555}
+footer{margin-top:32px;border-top:1px solid #ddd;font-size:.9rem;color:#555}
+@media (max-width:600px){
+tr:first-child{display:none}
+tr{display:block;border:1px solid #ccc;border-radius:6px;margin:10px 0;padding:8px 12px}
+td{display:block;border:0;padding:3px 0}
+td:first-child{font-weight:700}
+}
